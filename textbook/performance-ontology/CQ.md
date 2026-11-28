@@ -59,7 +59,7 @@
 
 - 일관성: HermiT 추론기 실행 결과 모순 없음
 - CQ1은 DL Query와 Snap SPARQL 모두 **입력하지 않은 performsIn**으로 물었는데 답이 나왔습니다. hasPerformer의 역관계를 추론기가 채운 결과입니다.
-- 배포본 검증: GitHub Pages에 올라간 파일(`https://johyeongseob.github.io/knowledge_graph/textbook/performance-ontology/protege_ontology.owl`)을 브라우저용 SPARQL 엔진 [Comunica](https://query.comunica.dev/)로 직접 질의했습니다. Comunica에는 추론기가 없어 **저장된 트리플만** 보므로, 추론에 기대는 CQ1은 답이 없고 저장된 사실만 쓰는 CQ2·CQ3은 답이 나옵니다.
+- 배포본 검증: GitHub Pages에 올라간 파일(`https://johyeongseob.github.io/knowledge-graph/textbook/performance-ontology/protege_ontology.owl`)을 브라우저용 SPARQL 엔진 [Comunica](https://query.comunica.dev/)로 직접 질의했습니다. Comunica에는 추론기가 없어 **저장된 트리플만** 보므로, 추론에 기대는 CQ1은 답이 없고 저장된 사실만 쓰는 CQ2·CQ3은 답이 나옵니다.
 - 검증 페이지: 같은 폴더의 `viewer.html`이 배포된 파일을 읽어 CQ를 실행합니다. `owl:inverseOf`만 처리하는 간단한 추론을 켜고 끌 수 있어, CQ1이 추론 여부에 따라 달라지는 것을 직접 볼 수 있습니다.
 
 ---
